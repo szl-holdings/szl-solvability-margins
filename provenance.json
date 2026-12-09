@@ -1,0 +1,31 @@
+{
+ "lane": "szl-solvability-margins",
+ "created": "2026-12-09",
+ "source_of_truth": "github.com/szl-holdings/szl-solvability-margins",
+ "hf_mirror": "huggingface.co/datasets/SZLHOLDINGS/szl-solvability-margins",
+ "study_pack_receipt": {
+  "wave_logs_path": "mesh/2026-12-09/ouroboros/domain-leader-dpo-study/pack.json",
+  "sha256": "33d3e9da44331a1f547b6dd5209b15c22dd2ce47c162a6ddf48fc56308c2442e"
+ },
+ "frontier_context": {
+  "incumbent": "r20-shrink25 sha ca858ea1...",
+  "gate": 0.9322,
+  "r38rs": "RED 0.8229 balanced, paired 0.625, heldout 0.8333, 20261209T012815Z",
+  "r39dpo": "sibling lane FIRED 2026-12-09T02:05Z, observed zero-stomp"
+ },
+ "gates": {
+  "heldout": 0.95,
+  "ftc": 0.875,
+  "control": 0.875,
+  "paired": 0.8,
+  "balanced": 0.9322,
+  "policy": "UNTOUCHED"
+ },
+ "doctrine": [
+  "fail-closed",
+  "receipts-before-ledger",
+  "no manufactured green",
+  "FIRE_LOCK",
+  "zero sibling stomps"
+ ]
+}
