@@ -5,6 +5,10 @@
 This repo is the canonical GitHub source (szl-holdings) for the r40 abstention-via-preference absorb lane.
 It is mirrored to the Hugging Face org as dataset [SZLHOLDINGS/szl-solvability-margins](https://huggingface.co/datasets/SZLHOLDINGS/szl-solvability-margins).
 
+## Scope and data boundary
+
+Pair construction uses student answers already on disk and performs zero new generation. Offline unit tests use synthetic probes and no GPU. Clinical scope and patient-data or PHI acceptance are UNKNOWN; no non-clinical boundary is stated.
+
 ## Why this exists
 
 The frontier wall (receipted, r38rs RED 2026-12-09): heldout abstention 0.8333 vs the 0.95 gate, paired discrimination 0.625 vs the 0.80 gate.
@@ -42,3 +46,11 @@ Nothing in this repo fires a training run. FIRE_LOCK stands: the dojo chain owns
 - MASH, Modeling Abstention via Selective Help-Seeking, arXiv 2510.01152
 
 Apache-2.0. Owner: Stephen Lutar, SZL Holdings.
+## What this is NOT
+
+- Nothing in the repository fires a training run; the dojo chain owns fires and the owner gives GO.
+- `src/solvability_pairs.py` is WRITTEN but UNTESTED until a dry-run on the box.
+- `src/consistency_shell.py` is WRITTEN but UNTESTED until run on the box; it is diagnostic only and never promotes.
+- The r40 preregistration is not fired, and its gates are untouched.
+- The evaluation harness is sibling-owned in `szl-abstention-frontier` and is untouched.
+- `szl-nemo` is not the Nemotron backbone.
